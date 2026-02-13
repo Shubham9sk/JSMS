@@ -1,0 +1,106 @@
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ background: linear-gradient(135deg, #e7f157ff, #d8e7f7ff);
+  min-height: 100vh;
+}
+/* ===== Fixed Header ===== */
+.main-header {
+  width: 100%;
+  background: linear-gradient(90deg, #272726, #a3d7f1);
+  color: #fff;
+  padding: 15px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;  /* changed from sticky */
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+ .nav-links {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+/* Welcome text */
+.welcome {
+  color: #fff;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #f44336;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-right: 50px;
+  transition: background 0.3s ease;
+  text-decoration: none;
+  color: #fff;
+}
+
+.logout-btn:hover {
+  background: #d32f2f;
+}
+
+/* Dashboard layout */
+.dashboard {
+  padding: 20px;
+}
+
+input,
+select {
+  margin: 5px;
+  padding: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th,
+td {
+  border: 1px solid #000000;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #f4f4f4;
+}

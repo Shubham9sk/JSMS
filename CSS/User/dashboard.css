@@ -1,0 +1,436 @@
+/* ===================== General Body ===================== */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #fff0f5, #1b1b1b);
+  background-attachment: fixed; /* Fixes the background in place */
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #3b2f1c;
+  overflow-x: hidden;
+}
+
+/* ===================== Header ===================== */
+.main-header {
+  width: 100%;
+  background: linear-gradient(90deg, #272726, #a3d7f1);
+  color: #fff;
+  padding: 15px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo */
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-right: 50px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.2s ease;
+  padding: 6px 8px;
+  border-radius: 5px;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+  transform: translateY(-2px);
+}
+
+/* Responsive Header for smaller screens */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo {
+    margin-bottom: 5px;
+  }
+}
+
+/* ===================== Hero ===================== */
+.hero {
+  text-align: center;
+  padding: 10px 20px;
+  background: url("../IMAGE/1.jpg") no-repeat center center/cover;
+  color: white;
+  position: relative;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(27, 27, 27, 0.6);
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 span {
+  color: #f8d46b;
+  text-shadow: 0 0 12px #f8d46b, 0 0 20px #ff4d4d;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #ffd1dc;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===================== Product Cards ===================== */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.product-card {
+  background: linear-gradient(145deg, #fff0f5, #1b1b1b);
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5), inset 0 0 10px rgba(255,192,203,0.2);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.7), 0 0 20px #f8d46b;
+}
+
+.product-card img {
+  max-width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  color: #f8d46b;
+  text-shadow: 0 0 8px #f8d46b;
+  margin: 8px 0;
+}
+
+.product-card .price {
+  font-weight: bold;
+  color: #ff4d4d;
+  margin: 5px 0;
+}
+
+.product-card .actions button {
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: linear-gradient(145deg, #f8d46b, #ff4d4d);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+  transition: all 0.2s;
+}
+
+.product-card .actions button:hover {
+  background: linear-gradient(145deg, #ff4d4d, #f8d46b);
+  transform: translateY(-2px);
+}
+
+/* Download Image Button */
+.download-btn {
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: linear-gradient(145deg, #f8d46b, #ff4d4d);
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+  transition: all 0.2s ease;
+}
+
+.download-btn:hover {
+  background: linear-gradient(145deg, #ff4d4d, #f8d46b);
+  transform: translateY(-2px);
+}
+
+/* ===================== Footer ===================== */
+footer {
+  text-align:center;
+  background: #1b1b1b;
+  color: #f8d46b;
+  padding: 25px;
+  font-weight: 500;
+  border-top: 2px solid #ff4d4d;
+  letter-spacing: 0.5px;
+}
+footer a {
+  color: #ff4d4d;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ===================== Jewellery Category Section ===================== */
+.category-section {
+  text-align: center;
+  padding: 10px 20px;
+  background: linear-gradient(145deg, #f3f2f2, #2c2c2c);
+  color: white;
+}
+
+.category-title {
+  font-size: 28px;
+  color: #f8d46b;
+  letter-spacing: 3px;
+  margin-bottom: 40px;
+  text-shadow: 0 0 10px #f8d46b;
+}
+
+.category-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.category-card {
+  width: 240px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.category-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.7), 0 0 20px #f8d46b;
+}
+
+.category-info {
+  background: rgba(0,0,0,0.8);
+  color: #fff;
+  padding: 15px 0;
+}
+
+.category-info h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #f8d46b;
+}
+
+.category-info p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  color: #ffc0cb;
+  letter-spacing: 1px;
+}
+
+/* ===================== Jewellery Banner ===================== */
+.jewellery-banner {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.jewellery-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* ===================== Jewellery Slider ===================== */
+.jewellery-slider {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  position: relative;
+}
+
+.slide img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.slide-text {
+  position: absolute;
+  bottom: 50px;
+  left: 50px;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 15px 25px;
+  border-radius: 8px;
+}
+
+.slide-text h2 {
+  font-size: 48px;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+/* Slider Navigation */
+.jewellery-slider .prev,
+.jewellery-slider .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px 18px;
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+
+.jewellery-slider .prev:hover,
+.jewellery-slider .next:hover {
+  background: #f8d46b;
+  color: #1b1b1b;
+}
+
+.jewellery-slider .prev {
+  left: 20px;
+}
+.jewellery-slider .next {
+  right: 20px;
+}
+
+/* ===================== Jewellery Gallery ===================== */
+.jewellery-gallery {
+  text-align: center;
+  background: #ffffff;
+  padding: 60px 20px;
+}
+
+.gallery-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1b1b1b;
+  margin-bottom: 40px;
+  letter-spacing: 2px;
+}
+
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.gallery-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.gallery-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.gallery-info {
+  padding: 15px;
+}
+
+.gallery-info h3 {
+  margin: 8px 0;
+  font-size: 18px;
+  color: #1b1b1b;
+}
+
+.gallery-info .price {
+  font-size: 16px;
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+.gallery-info .old-price {
+  text-decoration: line-through;
+  color: #777;
+  font-size: 14px;
+  margin-left: 6px;
+}
+
+.gallery-info .discount {
+  color: #28a745;
+  font-weight: bold;
+  font-size: 14px;
+  margin-top: 5px;
+}

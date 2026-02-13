@@ -1,0 +1,77 @@
+/* ===== Header ===== */
+.main-header {
+  width: 100%;
+  background: linear-gradient(90deg, #272726, #a3d7f1);
+  color: #fff;
+  padding: 15px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Prevent overlap with fixed header */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f4f4;
+  padding: 100px 20px 20px 20px;
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffd700;
+}
+
+/* Welcome text */
+.welcome {
+  color: #fff;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #f44336;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  margin-right: 50px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: #d32f2f;
+  transform: translateY(-2px);
+}
+
+.dashboard { padding: 20px; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+th { background: #f4f4f4; }
+

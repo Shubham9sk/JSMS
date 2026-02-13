@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login - Jewellery Shop</title>
+    <link rel="stylesheet" href="../CSS/login.css">
+
+    <style>
+
+
+    </style>
+</head>
+<body>
+    
+
+
+  <div class="wrapper">
+    <!-- Left Side Image -->
+    <div class="left-image">
+     <img src="..\IMAGE\loginimg.jpeg" id="Login_img" width="50px">
+    </div>
+
+    <div class="form-container">
+      
+      <h2>Login</h2>
+        <form action="../PHP/login.php" method="POST">
+            <input type="text" name="username" placeholder="Username" required>
+            <div class="password-wrapper">
+            <input type="password" name="password" id="password" placeholder="Password" required>
+            <span onclick="togglePassword()">
+            <h2 id="toggleIcon">👁️</h2>
+            </span>
+            </div>
+            <input type="submit" value="Login">
+        </form>  
+        
+        <p>Don't have an account? <a href="register.html">Register</a></p>
+          <a href="../PHP\forgot_password.php">Forgot Password?</a>
+
+       </div>
+  </div>
+
+   <script>
+function togglePassword() {
+    const pwd = document.getElementById("password");
+    const icon = document.getElementById("toggleIcon");
+
+    if (pwd.type === "password") {
+        pwd.type = "text";
+        icon.textContent = "🙈"; // change to hide icon
+    } else {
+        pwd.type = "password";
+        icon.textContent = "👁️"; // change back to show icon
+    }
+}
+</script>
+
+</body>
+</html>

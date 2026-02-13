@@ -1,0 +1,317 @@
+/* ====== RESET ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ====== BODY ====== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color: #f0eeee;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== HEADER ====== */
+.main-header {
+  width: 100%;
+  background: linear-gradient(90deg, #272726, #ca0f0f);
+  color: #fff;
+  padding: 15px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Logo */
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: #f5f5f5;
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background: rgba(255, 215, 0, 0.3);
+  color: #fff;
+  box-shadow: 0 0 12px rgba(255, 215, 0, 0.5);
+}
+
+/* Welcome text */
+.welcome {
+  color: #c0c0c0;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Logout Button */
+.logout-btn {
+  background: #f44336;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  margin-right: 20px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: linear-gradient(45deg, #ff5252, #d50000);
+  transform: translateY(-2px);
+}
+
+/* ====== TABLE (if used) ====== */
+table { 
+  border-collapse: collapse; 
+  width: 90%; 
+  margin: 40px auto; 
+}
+
+th, td { 
+  border: 1px solid #aaa; 
+  padding: 10px; 
+  text-align: left; 
+}
+
+img { 
+  width: 100px; 
+  height: auto; 
+}
+
+h2 { 
+  text-align: center; 
+}
+
+.actions a { 
+  margin-right: 10px; 
+  text-decoration: none;
+  color: blue;
+}
+
+.actions a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background-color: #ffd700;
+  border: none;
+  padding: 6px 12px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e6c200;
+}
+
+/* ====== SPECIAL BUTTONS ====== */
+.back-btn {
+  background: linear-gradient(45deg, #fff, #bdbdbd);
+  color: #000;
+  font-weight: 600;
+  border: none;
+}
+
+.back-btn:hover {
+  background: linear-gradient(45deg, #e0e0e0, #fafafa);
+  transform: translateY(-2px);
+}
+
+/* ====== PRODUCT SECTION ====== */
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 35px;
+  padding: 50px 60px;
+}
+
+/* ====== PRODUCT CARD ====== */
+.product-card {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.08);
+  text-align: center;
+  overflow: hidden;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: all 0.4s ease;
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.product-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 10px 40px rgba(255, 215, 0, 0.4);
+}
+
+/* ====== PRODUCT IMAGE ====== */
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover img {
+  filter: brightness(1.1) contrast(1.05);
+}
+
+/* ====== PRODUCT TEXT ====== */
+.product-card h3 {
+  font-size: 18px;
+  margin-top: 10px;
+  color: #fff;
+  font-weight: 600;
+  text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #ccc;
+  margin: 5px 0;
+}
+
+/* ====== ACTION BUTTONS ====== */
+.actions {
+  margin-top: 10px;
+}
+
+.download-btn,
+.like-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Silver Download Button */
+.download-btn {
+  background: linear-gradient(145deg, #bdbdbd, #f5f5f5);
+  color: #000;
+  box-shadow: 0 3px 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Gold Like Button */
+.like-btn {
+  background: linear-gradient(145deg, #bdbdbd, #f5f5f5);
+  color: #000;
+  box-shadow: 0 3px 10px rgba(255, 215, 0, 0.3);
+}
+
+/* Diamond effect for liked */
+.like-btn.liked {
+  background: linear-gradient(145deg, #c0f7ff, #e0ffff);
+  color: #000;
+  box-shadow: 0 3px 15px rgba(224, 255, 255, 0.7);
+}
+
+.download-btn:hover {
+  background: linear-gradient(145deg, #e0e0e0, #ffffff);
+  transform: translateY(-2px);
+}
+
+.like-btn:hover {
+  background: linear-gradient(145deg, #fff5c0, #ffec80);
+  transform: translateY(-2px);
+}
+
+/* ====== FOOTER ====== */
+footer {
+  background: linear-gradient(90deg, #0d0d0d, #1a1a1a);
+  color: #aaa;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+  margin-top: auto;
+  letter-spacing: 1px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ====== RESPONSIVE ====== */
+@media (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px 25px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .product-container {
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .product-card img {
+    height: 180px;
+  }
+}
+
+.feedback-btn {
+  margin-left: 5px;
+}
+
+/* Make the filter section fixed at the top */
+.filter-section {
+    position: sticky;      /* stays fixed while scrolling */
+    top: 0;                /* distance from top */
+    background-color: #fff;/* match your page background */
+    z-index: 999;          /* stay above other content */
+    padding: 15px 60px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filter-form input,
+.filter-form select,
+.filter-form button {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.filter-form button {
+    background: #ffd700;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}

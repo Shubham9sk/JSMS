@@ -1,0 +1,231 @@
+/* =============================
+   General Styling
+============================= */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f8f8f8;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+/* =============================
+   Header / Shop Info
+============================= */
+.invoice-header {
+  text-align: center;
+  border-bottom: 3px solid #d4af37;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+}
+
+.invoice-header h1 {
+  color: #b8860b;
+  font-size: 32px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.invoice-header p {
+  margin: 5px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* =============================
+   Invoice Container
+============================= */
+.invoice-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 800px;
+  margin: auto;
+}
+
+.invoice-container h2 {
+  text-align: center;
+  color: #333;
+  border-bottom: 2px solid #b8860b;
+  padding-bottom: 10px;
+}
+
+/* =============================
+   Table Styling
+============================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 10px;
+  text-align: center;
+}
+
+td {
+  padding: 8px;
+  text-align: center;
+}
+
+tfoot td {
+  font-weight: bold;
+  background-color: #f9f9f9;
+}
+
+/* =============================
+   Buttons
+============================= */
+.invoice-actions {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.print-btn,
+.back-btn {
+  background-color: #b8860b;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.print-btn:hover,
+.back-btn:hover {
+  background-color: #a17509;
+}
+
+/* =============================
+   Print Mode
+============================= */
+@media print {
+  body {
+    background: white;
+    margin: 0;
+  }
+
+  .invoice-header {
+    border: none;
+    margin-bottom: 10px;
+  }
+
+  .invoice-container {
+    box-shadow: none;
+    border: none;
+  }
+
+  .print-btn,
+  .back-btn {
+    display: none;
+  }
+
+  @page {
+    margin: 20mm;
+  }
+}
+
+/* =============================
+   Admin Header (Fixed & Responsive)
+============================= */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 30px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+  z-index: 1000;
+  flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+
+header .logo {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 5px;
+   margin-right: 50px;
+  
+}
+
+header nav a,
+header nav .welcome {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 15px;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+header nav a:hover {
+  color: #f0b90b; /* gold hover effect */
+}
+
+header nav .welcome {
+  color: #ddd;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #f44336;
+  padding: 5px 14px;
+  border-radius: 5px;
+  transition: background 0.2s ease;
+  text-decoration: none;
+}
+
+.logout-btn:hover {
+  background: #d32f2f;
+}
+
+/* Push content below fixed header */
+.header-space {
+  margin-top: 90px;
+}
+
+/* =============================
+   Responsive Fixes
+============================= */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+  }
+
+  header nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 10px;
+     margin-left: 10px;
+  }
+
+  .header-space {
+    margin-top: 130px;
+  }
+}

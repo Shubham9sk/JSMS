@@ -1,0 +1,213 @@
+/* ===== Base Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background: linear-gradient(135deg, #e7f157ff, #d8e7f7ff);
+  min-height: 100vh;
+  color: #000;
+}
+
+/* ===== Header ===== */
+.main-header {
+  width: 100%;
+ background: linear-gradient(90deg, #272726, #a3d7f1);
+  color: #fff;
+  padding: 15px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+}
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+.nav-links a:hover {
+  color: #ffd700;
+}
+.logout-btn {
+  background: #f44336;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+.logout-btn:hover {
+  background: #d32f2f;
+}
+.welcome {
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* ===== Container ===== */
+.container {
+  padding: 120px 40px 40px 40px;
+}
+h2 {
+  color: #000;
+  font-size: 26px;
+  margin-bottom: 15px;
+    text-align: center;
+}
+
+/* ===== Filter Form ===== */
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+.filter-form label {
+  color: #111;
+  font-weight: 500;
+}
+.filter-form input,
+.filter-form select {
+  padding: 6px 10px;
+  margin-left: 5px;
+  border-radius: 4px;
+  border: 1px solid #999;
+}
+.filter-form button {
+  background: #bfa76f;
+  color: #000;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.filter-form .reset-btn {
+  background: #444;
+  color: #fff;
+  padding: 7px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.filter-form button:hover {
+  background: #d4af37;
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+th, td {
+  padding: 10px;
+  border: 1px solid #aaa;
+  text-align: center;
+}
+th {
+  background: linear-gradient(90deg, #000, #3a3a3a, #bfa76f);
+  color: #fff;
+}
+td {
+  background: #f8f8f8;
+}
+.view-btn {
+  background: #d4af37;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.view-btn:hover {
+  background: #c0c0c0;
+}
+
+
+<style>
+/* Fixed Filter Bar */
+.filter-bar {
+  position: sticky;
+  top: 70px;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  border: 1px solid #ccc;
+  padding: 10px;
+  z-index: 999;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-radius: 10px;
+}
+
+/* Dropdown for Download */
+.download-container {
+  position: relative;
+  display: inline-block;
+}
+
+.download-btn {
+  background: #0078d7;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.download-btn:hover {
+  background: #005fa3;
+}
+
+.dropdown {
+  display: none;
+  position: absolute;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  border-radius: 6px;
+  min-width: 160px;
+  z-index: 1000;
+}
+
+.dropdown a {
+  color: black;
+  padding: 10px 15px;
+  text-decoration: none;
+  display: block;
+  font-weight: 500;
+}
+
+.dropdown a:hover {
+  background-color: #f1f1f1;
+}
+
+/* Show dropdown when active */
+.download-container:hover .dropdown {
+  display: block;
+}
+
+.print-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.print-btn:hover {
+  background: #218838;
+}
+</style>
